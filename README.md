@@ -6,7 +6,7 @@
 ![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-tmdbindo-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/stargazers)
 
-Unified **TMDB** extension (**TMDBIndo**) for **CloudStream** providing Movies, TV Series, Asian Dramas, and Anime with Indonesian subtitles from 5 concurrent sources (**IDLIX**, **LK21**, **BlurayUFR**, **Rebahin**, and **Otakudesu**).
+Unified **TMDB** extension (**TMDBIndo**) for **CloudStream** providing Movies, TV Series, Asian Dramas, and Anime with Indonesian subtitles from 5 concurrent sources (**BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, and **Otakudesu**).
 
 > **Other CloudStream Repositories:** **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Global, Asian & Anime Original-Voice up to 4K) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Family & Kids `G/PG/PG-13`) · **[IndoSub CloudStream](https://github.com/streamcraftlabs/indosub-cloudstream-plugin)** (`subindocs` — Standalone Indonesian subtitle extensions)
 
@@ -59,11 +59,11 @@ All matching sources run concurrently inside **TMDBIndo** with automatic title, 
 
 | Source | Media Types | Subtitles |
 |---|---|---|
-| **IDLIX** | Movies, TV Series, Anime | Softsub (Multi-language / ID) |
-| **LK21** | Movies, TV Series | Hardsub (Indonesian) |
-| **BlurayUFR** | Movies, TV Series | Softsub / Hardsub (ID) |
-| **Rebahin** | Movies, TV Series | Softsub / Hardsub (ID) |
-| **Otakudesu** | Anime *(TMDB → AniList)* | Hardsub (Indonesian) |
+| **BlurayUFR** | Movies, TV Series | Indonesian |
+| **IDLIX** | Movies, TV Series | Indonesian |
+| **LK21** | Movies, TV Series | Indonesian |
+| **Rebahin** | Movies, TV Series | Indonesian |
+| **Otakudesu** | Anime *(TMDB → AniList)* | Indonesian |
 
 ---
 
@@ -74,7 +74,6 @@ All matching sources run concurrently inside **TMDBIndo** with automatic title, 
 - **Smart TMDB Matching & Caching:** Scores title, year, and season/episode numbers with alternative-title support and lightweight AniList cour resolution for multi-season anime.
 - **Native Softsub Pipeline:** Attaches normalized soft subtitles from active sources only in `[Source] Language` format (with `*` for the priority source) and reads CloudStream's **Settings → Subtitles** preferences automatically.
 - **Smart Quality Filtering & Deduplication:** Keeps **2160p**, **1080p**, **720p**, **480p**, and **Auto** with zero duplicate sources or resolutions.
-- **In-App IDLIX Token Refresh:** Automatically refreshes expiring IDLIX session tokens without interfering with streams from the other 4 sources.
 
 ---
 
@@ -82,9 +81,8 @@ All matching sources run concurrently inside **TMDBIndo** with automatic title, 
 
 In **CloudStream → Settings → Extensions → TMDBIndo CloudStream → TMDBIndo (Settings icon)**, you can optionally configure:
 - **Digital Releases Only:** Toggle on/off across both Home and Search *(enabled by default; refresh Home after changing)*.
-- **Auto-Select Subtitle Priority:** Prioritize subtitles from `Auto` *(match top active source)*, `IDLIX`, `BlurayUFR`, `Rebahin`, or `None`.
-- **Custom Mirror URLs:** Override default domains for **IDLIX**, **LK21**, **BlurayUFR**, **Rebahin**, and **Otakudesu** if blocked by your ISP.
-- **Optional IDLIX Account:** Enter username/email and password if required for playback verification.
+- **Auto-Select Subtitle Priority:** Prioritize subtitles using `Auto` *(match top active source)*, a preferred provider, or `None`.
+- **Custom Mirror URLs:** Override default domains for **BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, and **Otakudesu** if blocked by your ISP.
 
 ---
 
