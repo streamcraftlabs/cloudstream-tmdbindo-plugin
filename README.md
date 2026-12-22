@@ -1,6 +1,7 @@
 # TMDBIndo CloudStream Plugin
 
 ![CloudStream](https://img.shields.io/badge/CloudStream-Extension-3B82F6?style=for-the-badge)
+![Shortcode](https://img.shields.io/badge/Shortcode-tmdbindo-10B981?style=for-the-badge)
 ![Subtitles](https://img.shields.io/badge/Subtitles-Indonesian-10B981?style=for-the-badge)
 ![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-tmdbindo-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/stargazers)
@@ -35,7 +36,13 @@ You can also support ongoing development and maintenance via Crypto (**BTC / USD
 
 1. Open the **CloudStream** app on your Android phone, tablet, or Android TV.
 2. Go to **Settings** → **Extensions** → **Add repository**.
-3. Paste the **Repository URL**:
+3. Enter the **Shortcode**:
+
+```text
+tmdbindo
+```
+
+*(Or paste the full repository URL directly:)*
 
 ```text
 https://raw.githubusercontent.com/streamcraftlabs/cloudstream-tmdbindo-plugin/builds/repo.json
