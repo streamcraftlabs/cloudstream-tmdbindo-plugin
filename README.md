@@ -2,23 +2,23 @@
 
 ![CloudStream](https://img.shields.io/badge/CloudStream-Extension-3B82F6?style=for-the-badge)
 ![Shortcode](https://img.shields.io/badge/Shortcode-tmdbindo-10B981?style=for-the-badge)
-![Subtitles](https://img.shields.io/badge/Subtitles-Indonesian-10B981?style=for-the-badge)
-![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
+![Bahasa](https://img.shields.io/badge/Subtitle-Indonesia-EF4444?style=for-the-badge)
+![Kualitas](https://img.shields.io/badge/Kualitas-Hingga%204K-8B5CF6?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-tmdbindo-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/stargazers)
 
-Unified **TMDB** extension (**TMDBIndo**) for **CloudStream** providing Movies, TV Series, Asian Dramas, and Anime with Indonesian subtitles from 5 concurrent sources (**BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, and **Otakudesu**).
+Ekstensi **TMDB** terpadu (**TMDBIndo**) untuk **CloudStream** yang menyediakan film, serial TV, drama Asia, dan anime **Subtitle Indonesia** dari 5 sumber paralel (**BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, dan **Otakudesu**).
 
-> **Other CloudStream Repositories:** **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Global, Asian & Anime Original-Voice up to 4K) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Family & Kids `G/PG/PG-13`) · **[IndoSub CloudStream](https://github.com/streamcraftlabs/indosub-cloudstream-plugin)** (`subindocs` — Standalone Indonesian subtitle extensions)
+> **Repositori CloudStream Lainnya:** **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Katalog Global, Asia & Anime hingga 4K Multi-Sub) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Katalog Keluarga & Anak `G/PG/PG-13`) · **[IndoSub CloudStream](https://github.com/streamcraftlabs/indosub-cloudstream-plugin)** (`subindocs` — Ekstensi mandiri Subtitle Indonesia)
 
 ---
 
-## Support This Project
+## Dukung Proyek Ini
 
-If you find **TMDBIndo** useful, please consider giving this repository a **⭐ Star** on GitHub so more users can discover it!
+Jika **TMDBIndo** bermanfaat dan membantu Anda menonton dengan nyaman, mohon beri **⭐ Star** pada repository GitHub ini agar lebih mudah ditemukan pengguna lain.
 
-You can also support ongoing development and maintenance via Crypto (**BTC / USDT**):
+Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **Crypto (BTC / USDT)**:
 
-| Network | Asset | Wallet Address | QR Code |
+| Jaringan | Aset | Alamat Wallet | QR Code |
 |---|---|---|---|
 | **Bitcoin** | `BTC` | `bc1qjyghmxasr0rv9yxq9js5wntwv7gxu25dvkagxa` | <img src="assets/btc-qr.png" alt="Bitcoin (BTC) QR Code" width="140"> |
 | **Ethereum (ERC-20) / Arbitrum** | `USDT` | `0x70a2799432e460f9ca67b069184af475686a7a28` | <img src="assets/usdt-erc20-qr.png" alt="USDT Ethereum / Arbitrum QR Code" width="140"> |
@@ -26,68 +26,68 @@ You can also support ongoing development and maintenance via Crypto (**BTC / USD
 
 ---
 
-## Installation in CloudStream
+## Cara Install di CloudStream
 
-**Option 1 — 1-Click Install (Android phones & tablets):**
+**Cara 1 — 1-Click Install (untuk HP Android & Tablet):**
 
-[![Install in CloudStream](https://img.shields.io/badge/1--Click%20Install-CloudStream-2563EB?style=for-the-badge)](https://streamcraftlabs.github.io/cloudstream-tmdbindo-plugin/)
+[![Install di CloudStream](https://img.shields.io/badge/1--Click%20Install-CloudStream-2563EB?style=for-the-badge)](https://streamcraftlabs.github.io/cloudstream-tmdbindo-plugin/)
 
-**Option 2 — Manual Install (Android TV & Mobile):**
+**Cara 2 — Install Manual (Android TV & HP):**
 
-1. Open the **CloudStream** app on your Android phone, tablet, or Android TV.
-2. Go to **Settings** → **Extensions** → **Add repository**.
-3. Enter the **Shortcode**:
+1. Buka aplikasi **CloudStream** di Android (HP, Tablet, atau Android TV).
+2. Masuk ke **Settings** → **Extensions** → **Add repository**.
+3. Masukkan **Shortcode** berikut:
 
 ```text
 tmdbindo
 ```
 
-*(Or paste the full repository URL directly:)*
+*(Atau tempel URL repository lengkap secara langsung:)*
 
 ```text
 https://raw.githubusercontent.com/streamcraftlabs/cloudstream-tmdbindo-plugin/builds/repo.json
 ```
 
-4. Open the **TMDBIndo CloudStream** repository and install **TMDBIndo**.
-5. Updates are built and published automatically via CI whenever a new version is released.
+4. Buka repository **TMDBIndo CloudStream**, lalu install **TMDBIndo**.
+5. Ekstensi akan mendapatkan pembaruan otomatis melalui CI setiap kali versi baru dirilis.
 
 ---
 
-## Included Sources
+## Daftar Sumber
 
-All matching sources run concurrently inside **TMDBIndo** with automatic title, year, and season/episode matching against TMDB (`en-US` catalog).
+Seluruh sumber yang cocok dijalankan secara paralel di dalam **TMDBIndo** dengan pencocokan judul, tahun, serta season/episode otomatis terhadap katalog TMDB (`en-US`).
 
-| Source | Media Types | Subtitles |
+| Sumber | Kategori | Subtitle |
 |---|---|---|
-| **BlurayUFR** | Movies, TV Series | Indonesian |
-| **IDLIX** | Movies, TV Series | Indonesian |
-| **LK21** | Movies, TV Series | Indonesian |
-| **Rebahin** | Movies, TV Series | Indonesian |
-| **Otakudesu** | Anime *(TMDB → AniList)* | Indonesian |
+| **BlurayUFR** | Movie, TV Series | Indonesia |
+| **IDLIX** | Movie, TV Series | Indonesia |
+| **LK21** | Movie, TV Series | Indonesia |
+| **Rebahin** | Movie, TV Series | Indonesia |
+| **Otakudesu** | Anime *(TMDB → AniList)* | Indonesia |
 
 ---
 
-## Key Features
+## Fitur Utama
 
-- **Unified TMDB Catalog (`en-US`):** Uses the same 21 curated home categories (`Popular Movies`, `Popular Series`, `Top Movies`, `Top Series`, `Action`, `Comedy`, `Crime`, `Family`, `Horror`, `Music`, `Sci-Fi`, `Thriller`, `Animation`, `Korean Movies`, `Korean Series`, `Japanese Movies`, `Japanese Series`, `Chinese Movies`, `Chinese Series`, `Indonesian Movies`, `Anime`, plus `Search`).
-- **Digital Releases Only Filter:** Enabled by default across Home and Search to prioritize released Movies and aired Series.
-- **Smart TMDB Matching & Caching:** Scores title, year, and season/episode numbers with alternative-title support and lightweight AniList cour resolution for multi-season anime.
-- **Native Softsub Pipeline:** Attaches normalized soft subtitles from active sources only in `[Source] Language` format (with `*` for the priority source) and reads CloudStream's **Settings → Subtitles** preferences automatically.
-- **Smart Quality Filtering & Deduplication:** Keeps **2160p**, **1080p**, **720p**, **480p**, and **Auto** with zero duplicate sources or resolutions.
-
----
-
-## Optional Settings
-
-In **CloudStream → Settings → Extensions → TMDBIndo CloudStream → TMDBIndo (Settings icon)**, you can optionally configure:
-- **Digital Releases Only:** Toggle on/off across both Home and Search *(enabled by default; refresh Home after changing)*.
-- **Auto-Select Subtitle Priority:** Prioritize subtitles using `Auto` *(match top active source)*, a preferred provider, or `None`.
-- **Custom Mirror URLs:** Override default domains for **BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, and **Otakudesu** if blocked by your ISP.
+- **Katalog TMDB Terpadu (`en-US`):** Menyediakan 21 kategori beranda (`Popular Movies`, `Popular Series`, `Top Movies`, `Top Series`, `Action`, `Comedy`, `Crime`, `Family`, `Horror`, `Music`, `Sci-Fi`, `Thriller`, `Animation`, `Korean Movies`, `Korean Series`, `Japanese Movies`, `Japanese Series`, `Chinese Movies`, `Chinese Series`, `Indonesian Movies`, `Anime`, serta `Search`).
+- **Filter Digital Releases Only:** Aktif secara default di Beranda dan Pencarian untuk memprioritaskan film yang sudah rilis digital/fisik dan serial yang sudah tayang.
+- **Pencocokan TMDB & AniList Otomatis:** Menilai kecocokan judul, judul alternatif, tahun, dan season/episode serta mendukung pemetaan cour AniList untuk anime multi-season.
+- **Pipeline Subtitle Bawaan:** Melampirkan subtitle bawaan yang sudah dinormalisasi hanya dari sumber aktif dalam format `[Source] Language` (`*` untuk sumber prioritas) dan otomatis membaca preferensi **Settings → Subtitles** CloudStream.
+- **Filter Kualitas & Deduplikasi:** Menjaga resolusi **2160p**, **1080p**, **720p**, **480p**, dan **Auto** tanpa link atau resolusi ganda.
 
 ---
 
-## Troubleshooting & Community
+## Pengaturan Opsional
 
-- **Update Cache / SHA-256 Mismatch:** CloudStream caches extension manifests for ~15 minutes. If you see a `DigestException` right after a new release, wait ~15 minutes or go to Android **App Info → CloudStream → Force Stop → Clear Cache** and update again.
-- **ISP Domain Blocks:** Set a working mirror domain inside the plugin's Settings dialog if a source is blocked by your network.
-- **Bug Reports & Requests:** Encountered a broken title or stream error? Feel free to open an issue on the [Issues page](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/issues).
+Di **CloudStream → Settings → Extensions → TMDBIndo CloudStream → TMDBIndo (ikon Settings)**, Anda dapat mengatur:
+- **Digital Releases Only:** Aktif/nonaktifkan filter rilis digital di Beranda & Pencarian *(aktif secara default; muat ulang beranda setelah mengubah)*.
+- **Auto-Select Subtitle Priority:** Prioritaskan subtitle dengan mode `Auto` *(mengikuti sumber video teratas)*, sumber pilihan, atau `None`.
+- **Custom Mirror URL:** Ubah domain default untuk **BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, dan **Otakudesu** apabila terblokir operator.
+
+---
+
+## Tips & Troubleshooting
+
+- **Gagal Update (`DigestException` / SHA-256 mismatch):** CloudStream menyimpan cache daftar plugin sekitar ~15 menit. Jika muncul error saat langsung memperbarui, tunggu ~15 menit atau lakukan **Force Stop → Clear Cache** pada aplikasi CloudStream lalu coba update lagi.
+- **Domain Terblokir ISP:** Atur domain mirror aktif di menu Settings plugin atau aktifkan DNS Pribadi (`dns.adguard-dns.com` / `1dot1dot1dot1.cloudflare-dns.com`) di perangkat Anda.
+- **Lapor Bug / Request:** Menemukan judul bermasalah atau link mati? Silakan laporkan melalui halaman [Issues](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/issues).
