@@ -1,0 +1,8 @@
+{
+  "name": "TMDBIndo CloudStream",
+  "description": "Unified TMDB CloudStream extension repository with Indonesian subtitles via IDLIX, LK21, BlurayUFR, Rebahin, and Otakudesu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/streamcraftlabs/cloudstream-tmdbindo-plugin/builds/plugins.json"
+  ]
+}
