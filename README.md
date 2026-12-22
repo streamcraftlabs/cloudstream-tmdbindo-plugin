@@ -8,7 +8,7 @@
 
 Unified **TMDB** extension (**TMDBIndo**) for **CloudStream** providing Movies, TV Series, Asian Dramas, and Anime with Indonesian subtitles from 5 concurrent sources (**IDLIX**, **LK21**, **BlurayUFR**, **Rebahin**, and **Otakudesu**).
 
-> Looking for global multi-language Original-Voice sources? Check out **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub`) or family-friendly **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids`).
+> **Other CloudStream Repositories:** **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Global, Asian & Anime Original-Voice up to 4K) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Family & Kids `G/PG/PG-13`) · **[IndoSub CloudStream](https://github.com/streamcraftlabs/indosub-cloudstream-plugin)** (`subindocs` — Standalone Indonesian subtitle extensions)
 
 ---
 
