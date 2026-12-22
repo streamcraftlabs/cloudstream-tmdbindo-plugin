@@ -74,14 +74,14 @@ Seluruh sumber yang cocok dijalankan secara paralel di dalam **TMDBIndo** dengan
 - **Pencocokan TMDB & AniList Otomatis:** Menilai kecocokan judul, judul alternatif, tahun, dan season/episode serta mendukung pemetaan cour AniList untuk anime multi-season.
 - **Pipeline Subtitle Bawaan:** Melampirkan subtitle bawaan yang sudah dinormalisasi hanya dari sumber aktif dalam format `[Source] Language` (`*` untuk sumber prioritas) dan otomatis membaca preferensi **Settings → Subtitles** CloudStream.
 - **Filter Kualitas & Deduplikasi:** Menjaga resolusi **2160p**, **1080p**, **720p**, **480p**, dan **Auto** tanpa link atau resolusi ganda.
-- **Cloud Sync Antar Perangkat (Enkripsi End-to-End):** Sinkronisasi bawaan terenkripsi **AES-256-GCM** khusus untuk sesama **TMDBIndo** (semua perangkat memakai **TMDBIndo** dengan Sync Key `TMDBI-`). Sinkronkan riwayat tontonan, posisi lanjut nonton, library, pengaturan **TMDBIndo**, pengaturan CloudStream, dan akun tersimpan antar HP, tablet, & Android TV memakai **Sync Key** unik atau **kode pairing TV 8 digit** (tanpa perlu buat akun). Opsi *UI & Layout* nonaktif secara default agar tampilan HP dan TV tidak bentrok.
+- **Cloud Sync Antar Perangkat (Enkripsi End-to-End):** Sinkronisasi bawaan terenkripsi **AES-256-GCM** khusus untuk sesama **TMDBIndo** (semua perangkat memakai **TMDBIndo** dengan Sync Key `TMDBI-`). Sinkronkan riwayat tontonan, posisi lanjut nonton, library, pengaturan **TMDBIndo**, pengaturan CloudStream, dan akun tersimpan antar HP, tablet, & Android TV memakai **Sync Key** unik atau **kode pairing TV 8 digit** (tanpa perlu buat akun). Pengaturan UI & layout perangkat selalu disimpan lokal agar tampilan HP dan TV tidak bentrok.
 
 ---
 
 ## Pengaturan Opsional
 
 Di **CloudStream → Settings → Extensions → TMDBIndo CloudStream → TMDBIndo (ikon Settings)**, Anda dapat mengatur:
-- **Cloud Sync:** Buat **Sync Key** baru (`TMDBI-...`), masukkan key yang sudah ada, atau hubungkan Android TV dengan kode 8 digit. Atur toggle kategori secara terpisah (*Riwayat & Library*, *Pengaturan TMDBIndo*, *Pengaturan CloudStream & Login*, serta *UI & Layout*).
+- **Cloud Sync:** Buat **Sync Key** baru (`TMDBI-...`), masukkan key yang sudah ada, atau hubungkan Android TV dengan kode 8 digit. Atur toggle kategori secara terpisah (*Riwayat & Library*, *Pengaturan TMDBIndo*, dan *Pengaturan CloudStream & Login*).
 - **Digital Releases Only:** Aktif/nonaktifkan filter rilis digital di Beranda & Pencarian *(aktif secara default; muat ulang beranda setelah mengubah)*.
 - **Auto-Select Subtitle Priority:** Prioritaskan subtitle dengan mode `Auto` *(mengikuti sumber video teratas)*, sumber pilihan, atau `None`.
 - **Custom Mirror URL:** Ubah domain default untuk **BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, dan **Otakudesu** apabila terblokir operator.
