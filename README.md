@@ -5,6 +5,7 @@
 ![Bahasa](https://img.shields.io/badge/Subtitle-Indonesia-EF4444?style=for-the-badge)
 ![Kualitas](https://img.shields.io/badge/Kualitas-Hingga%204K-8B5CF6?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-tmdbindo-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/stargazers)
+[![Lapor Bug & Request](https://img.shields.io/badge/Lapor%20Bug%20%26-Request-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/issues/new/choose)
 
 Ekstensi **TMDB** terpadu (**TMDBIndo**) untuk **CloudStream** yang menyediakan film, serial TV, drama Asia, dan anime **Subtitle Indonesia** dari 5 sumber paralel (**BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, dan **Otakudesu**).
 
