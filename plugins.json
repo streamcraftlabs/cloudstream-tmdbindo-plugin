@@ -1,0 +1,24 @@
+[
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.themoviedb.org&sz=%size%",
+    "fileHash": "sha256-09353f3238bcb2580256878dcb9c68df8c884c1392931e773696d89e4675e3a5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin",
+    "fileSize": 303934,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 29,
+    "internalName": "TMDBIndo",
+    "description": "Unified TMDB provider for Movies, TV Series, Asian Dramas, and Anime with Indonesian Subtitles via IDLIX, LK21, BlurayUFR, Rebahin, and Otakudesu",
+    "url": "https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/releases/download/v29/TMDBIndo.cs3",
+    "name": "TMDBIndo"
+  }
+]
