@@ -7,7 +7,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-tmdbindo-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/stargazers)
 [![Lapor Bug & Request](https://img.shields.io/badge/Lapor%20Bug%20%26-Request-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin/issues/new/choose)
 
-Ekstensi **TMDB** terpadu (**TMDBIndo**) untuk **CloudStream** yang menyediakan film, serial TV, drama Asia, dan anime **Subtitle Indonesia** dari 5 sumber paralel (**BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, dan **Otakudesu**).
+Ekstensi **TMDB** terpadu (**TMDBIndo**) untuk **CloudStream** yang menyediakan film, serial TV, drama Asia, dan anime **Subtitle Indonesia** dari 5 sumber paralel (**BlurayUFR**, **IDLIX**, **LK21**, **PusatFilm21**, dan **Otakudesu**).
 
 > **Repositori CloudStream Lainnya:** **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Katalog Global, Asia & Anime hingga 4K Multi-Sub) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Katalog Keluarga & Anak `G/PG/PG-13`) · **[IndoSub CloudStream](https://github.com/streamcraftlabs/indosub-cloudstream-plugin)** (`subindocs` — Ekstensi mandiri Subtitle Indonesia)
 
@@ -68,7 +68,7 @@ Seluruh sumber yang cocok dijalankan secara paralel di dalam **TMDBIndo** dengan
 | **BlurayUFR** | Movie, TV Series | Indonesia |
 | **IDLIX** | Movie, TV Series | Indonesia |
 | **LK21** | Movie, TV Series | Indonesia |
-| **Rebahin** | Movie, TV Series | Indonesia |
+| **PusatFilm21** | Movie, TV Series | Indonesia |
 | **Otakudesu** | Anime *(TMDB → AniList)* | Indonesia |
 
 ---
@@ -90,7 +90,7 @@ Di **CloudStream → Settings → Extensions → TMDBIndo CloudStream → TMDBIn
 - **Cloud Sync:** Buat **Sync Key** singkat (`XXXX-XXXX-XXXX`), masukkan key yang sudah ada, atau hubungkan Android TV dengan scan **QR Code** / kode 8 digit. Atur toggle kategori secara terpisah (*Riwayat & Library*, *Pengaturan TMDBIndo*, dan *Pengaturan CloudStream & Login*).
 - **Digital Releases Only:** Aktif/nonaktifkan filter rilis digital di Beranda & Pencarian *(aktif secara default; muat ulang beranda setelah mengubah)*.
 - **Auto-Select Subtitle Priority:** Prioritaskan subtitle dengan mode `Auto` *(mengikuti sumber video teratas)*, sumber pilihan, atau `None`.
-- **Custom Mirror URL:** Ubah domain default untuk **BlurayUFR**, **IDLIX**, **LK21**, **Rebahin**, dan **Otakudesu** apabila terblokir operator.
+- **Custom Mirror URL:** Ubah domain default untuk **BlurayUFR**, **IDLIX**, **LK21**, **PusatFilm21**, dan **Otakudesu** apabila terblokir operator.
 
 ---
 
